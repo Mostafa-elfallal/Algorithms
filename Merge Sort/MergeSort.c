@@ -2,7 +2,7 @@
  * MergeSort.c
  *
  *  Created on: Jun 29, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 #include <stdlib.h>
 static void Merge(int Array[], int start ,int middle , int end ){

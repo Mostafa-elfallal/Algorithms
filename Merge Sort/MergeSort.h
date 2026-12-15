@@ -2,7 +2,7 @@
  * MergeSort.h
  *
  *  Created on: Jun 29, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 
 #ifndef MERGESORT_H_

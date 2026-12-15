@@ -2,7 +2,7 @@
  * insertion_sort.h
  *
  *  Created on: Jun 27, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 
 #ifndef INSERTION_SORT_H_

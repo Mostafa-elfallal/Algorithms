@@ -2,7 +2,7 @@
  * adv_insertion_sort.h
  *
  *  Created on: Jun 27, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 
 #ifndef ADV_INSERTION_SORT_H_

@@ -2,7 +2,7 @@
  * QuickSort.c
  *
  *  Created on: Aug 8, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 static void Swap(int Arr[],int first , int second){
 	int temp = Arr[first];

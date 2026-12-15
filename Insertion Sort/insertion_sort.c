@@ -2,7 +2,7 @@
  * insertion_sort.c
  *
  *  Created on: Jun 27, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 #include "insertion_sort.h"
 void insertion_sort(int Array[],int Array_size){

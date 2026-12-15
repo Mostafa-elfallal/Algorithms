@@ -2,7 +2,7 @@
  * QuickSort.h
  *
  *  Created on: Aug 8, 2021
- *      Author: Darsh
+ *      Author: Mostafa ElFallal
  */
 
 #ifndef QUICKSORT_H_
